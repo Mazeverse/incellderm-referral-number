@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://incellderm-referral-number.vercel.app/sitemap.xml
